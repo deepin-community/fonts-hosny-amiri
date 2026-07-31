@@ -1,14 +1,14 @@
-Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0
+ormat: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0
 Upstream-Contact: Khaled Hosny <khaledhosny@eglug.org>
 Upstream-Name: Amiri
 Source: https://www.amirifont.org
 
 Files: *
-Copyright: 2010-2017 Khaled Hosny <khaledhosny@eglug.org>
+Copyright: 2010-2022 Khaled Hosny <khaledhosny@eglug.org>
 License: OFL
 
 Files: debian/*
-Copyright: 2010-2013,2017-2019 أحمد المحمودي (Ahmed El-Mahmoudy) <aelmahmoudy@users.sourceforge.net>
+Copyright: 2010-2013,2017-2019,2023-2024 أحمد المحمودي (Ahmed El-Mahmoudy) <aelmahmoudy@users.sourceforge.net>
 License: OFL
 
 License: OFL

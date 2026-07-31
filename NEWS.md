@@ -1,16 +1,83 @@
-Amiri 0.113 (2020-06-02)
+Amiri 1.001 (2024-11-19)
 ------------------------
 
+Version 1.000 was supposed to be the final release, but a few issues appeared in it that necessitate a bug fix release. Hopefully this is really the final release.
+
+* Fix broken mark positioning in some versions of Adobe InDesign.
+* Fix double insertion of kashida before the _ain_ in words like يبلِّغ.
+* Use `rlig` feature not `calt` since our contextual substitutions are all required and should not be allowed to be disabled.
+
+Amiri 1.000 (2022-12-03)
+------------------------
+
+**This is the final version of Amiri fonts, no more development is expected**
+
+* Slanted fonts have been renamed Italic since this is less confusing.
+* Minor fixes.
+
+Amiri 0.900 (2022-10-05)
+------------------------
+This release is in preparation for frozen 1.0 release.
+
+* Remove zero-width Kashida hack needed for LibreOffice < 7.5, with this
+  release Kashida justification should be enabled for LibreOffice >= 7.5.
+* The font sources are now in Glyphs format, FontForge is no longer used for
+  editing the sources.
+* Remove the uyghur-hyphen PUA glyph.
+* Drop U+030A and U+0325 that were misused for Quranic symbols, and add U+08D1.
+* Localize stylistic set names.
+* Make medial hamza work with lam-alef ligature.
+
+Amiri 0.117 (2022-07-01)
+------------------------
+Fix erroneously colored glyphs in Amiri Quran Colored.
+
+Amiri 0.116 (2022-06-25)
+------------------------
+Fix missing dot colors in Amiri Quran Colored, a regression from 0.115 release.
+
+Amiri 0.115 (2022-06-23)
+------------------------
+* Various technical fixes for Google Fonts QA.
+* Improvements to small hamza position below alef maksura.
+* Support extensible overline for all fonts, not only Quran ones.
+* Add minimal set of Latin glyphs to Quran fonts.
+
+Amiri 0.114 (2022-03-08)
+------------------------
+* Use font bounding box for OS/2.usWinAscent and OS/2.usWinDescent.
+* Improve fraction digits.
+* Improve fatha on damma (https://github.com/alif-type/amiri/issues/200).
+* Add ARABIC END OF TEXT MARK (U+061D).
+* Add ARABIC POUND MARK ABOVE and ARABIC PIASTRE MARK ABOVE (U+0890–0891).
+* Documentation is now in HTML format.
+* Arabic variants of common characters are now the default, and Latin variants are the localized alternates.
+* More common characters are now upright in the slanted fonts.
+* Make ARABIC LETTER KAF WITH RING (U+06AB) use gaf not kaf form (https://github.com/aliftype/amiri/issues/196).
+* Support marks over Alef Wasla (https://github.com/aliftype/amiri/issues/186).
+* Fix mark collision in “الحجى” (https://github.com/aliftype/amiri/issues/192).
+* Fix legacy characters that has high hamza (https://github.com/aliftype/amiri/issues/173).
+* Fix mark collision in “يِحِ يِحٍ يٍحِ يٍحٍ” (https://github.com/aliftype/amiri/issues/162).
+* Fix mark collision in “لَله” (https://github.com/aliftype/amiri/issues/184).
+* Fix basmala in Amiri Quran Colored.
+* Support reversed comma and semicolon (U+2E41 and U+204F).
+* Add U+08BB–08BD.
+* Fix below dot position in ARABIC LETTER FEH WITH DOT BELOW (U+06A3).
+* Allow narrow no break space as base for small alef (https://github.com/aliftype/amiri/issues/217).
+* Fix swapped LRM and RLM glyphs.
+* Fix fatha position over small hamza above (https://github.com/aliftype/amiri/issues/227).
+
+Amiri 0.113 (2020-06-02)
+------------------------
 * Add U+08BA, U+08B6, U+08B7, U+08B8, and U+08B9.
 * Bug fixes:
-  - https://github.com/alif-type/amiri/issues/172
-  - https://github.com/alif-type/amiri/issues/187
+  - https://github.com/aliftype/amiri/issues/172
+  - https://github.com/aliftype/amiri/issues/187
 * Add ligature carets to Latin ligatures.
 * Building the fonts no longer requires FontForge.
 
 Amiri 0.112 (2019-09-29)
 ------------------------
-
 * Fix dot below (U+065C) and make it rounded not rectangular.
 * Add an Amiri.fontspec file for use with LaTeX fontspec package (#139).
 * Make the build reproducible.
@@ -26,7 +93,6 @@ Amiri 0.112 (2019-09-29)
 
 Amiri 0.111 (2017-12-30)
 ------------------------
-
 * Drop TTF files from the web fonts archive, WOFF and WOFF2 should be all one
   needs now.
 * Cosmetic changes to the CSS snippet.
@@ -39,17 +105,17 @@ Amiri 0.111 (2017-12-30)
   this is needed.
 * Fix wrong glyph class for U+0674 ARABIC LETTER HIGH HAMZA, causing it to be
   incorrectly treated as a zero width mark:
-  https://github.com/alif-type/amiri/issues/138.
+  https://github.com/aliftype/amiri/issues/138.
 * Drop localized Arabic names from the font (like style names), their support
   in application is spotty, also it is a bit Ugly to have the font presented
   with mixed language name, e.g. “Amiri عادي”, in some applications under
   Arabic locales.
 * Allow Kashida around floating Hamza:
-  https://github.com/alif-type/amiri/issues/137
+  https://github.com/aliftype/amiri/issues/137
 * Colorize Hamza above mark in colored Quran font:
-  https://github.com/alif-type/amiri/issues/136
+  https://github.com/aliftype/amiri/issues/136
 * Change the shape of Damma used in U+06C7 & U+0677:
-  https://github.com/alif-type/amiri/issues/123
+  https://github.com/aliftype/amiri/issues/123
 * Other smaller fixes.
 * OpenType layout tables are now compiled with FontTool’s feaLib instead of my
   FontForge fork. This is an attempt to make building the fonts from source
@@ -104,8 +170,8 @@ Amiri 0.109 (2016-11-20)
     - Improve and redo most of the Arabic math alphanumeric symbols.
     - https://github.com/khaledhosny/quran-data/issues/1
     - https://github.com/khaledhosny/quran-data/issues/4
-    - https://github.com/alif-type/amiri-font/issues/90
-    - https://github.com/alif-type/amiri-font/issues/106
+    - https://github.com/aliftype/amiri/issues/90
+    - https://github.com/aliftype/amiri/issues/106
 
 Amiri 0.108 (2015-09-21)
 ------------------------

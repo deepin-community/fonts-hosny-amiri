@@ -1,9 +1,9 @@
-[![Build Status](https://travis-ci.com/alif-type/amiri.svg?branch=master)](https://travis-ci.com/alif-type/amiri)
+[![Build](https://github.com/aliftype/amiri/actions/workflows/build.yml/badge.svg)](https://github.com/aliftype/amiri/actions/workflows/build.yml)
 
-Amiri Font
-==========
+Amiri
+=====
 
-Amiri is a classical Arabic typeface in Naskh style for typesetting books and
+Amiri (أميري) is a classical Arabic typeface in Naskh style for typesetting books and
 other running text.
 
 Amiri is a revival of the beautiful typeface pioneered in early 20th century by
@@ -26,20 +26,22 @@ included license file for more details.
 
 Latest version of the Amiri font can be obtained from its web site:
 
-> http://amirifont.org
+> https://aliftype.com/amiri
 
-Contributing
-------------
+Development status
+------------------
 
-To edit the font sources, you will need FontForge, preferably the latest
-version. To install FontForge on Debian and Ubuntu:
+Amiri was actively developed between 2008–2022, when version 1 was released and
+it was then considered mature enough that not further development is planned.
+No typeface is ever complete, but maintaining Amiri is increasingly time and
+effort-consuming due to a combination of decisions taken early on due to
+software limitations at the time its development started, as well as extensive
+character and glyph coverage. Amiri development might be restarted in the
+future under a different name with less backward-compatibility constraints, but
+nothing concrete is currently planed.
 
-    $ sudo apt-get install fontforge
-
-You can then open the source files in FontForge and start editing, either from
-GUI or from the command line:
-
-    $ fontforge sources/Amiri-Regular.sfdir
+Building
+--------
 
 To build the fonts you need a few Python packages:
 
@@ -51,5 +53,5 @@ To build the font files run:
 
     $ make ttf
 
-[1]: http://www.bibalex.org/bulaqpress/en/bulaq.htm "The Bulaq Press"
-[2]: http://scripts.sil.org/OFL "The Open Font License"
+[1]: https://www.bibalex.org/bulaqpress/en/bulaq.htm "The Bulaq Press"
+[2]: https://openfontlicense.org "The Open Font License"

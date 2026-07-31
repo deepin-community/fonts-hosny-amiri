@@ -9,12 +9,7 @@ languagesystem latn dflt;
 languagesystem latn TRK;
 
 #include "classes.fea"
-#include "composition.fea"
 #include "local.fea"
-
-#ifdef ITALIC
-#include "italic.fea"
-#endif
 
 #ifndef QURAN
 #include "digits.fea"
